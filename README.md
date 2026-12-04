@@ -19,7 +19,7 @@ Every game is ordinary PGN that any chess software can open. The data lives enti
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/chess-as-a-database.git
+git clone https://github.com/vollh4rD/chess-as-a-database.git
 cd chess-as-a-database
 pip install .            # installs the `chessdb` command
 ```
