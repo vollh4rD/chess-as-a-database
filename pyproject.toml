@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chess-as-a-database"
+version = "0.1.0"
+description = "Store any file as legal chess games (PGN), with erasure coding so lost games don't lose data."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+# Exact pins: decoding depends on python-chess producing identical move lists. See SPEC.md.
+dependencies = ["chess==1.11.2", "brotli==1.2.1", "zfec==1.6.0.0"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+chessdb = "chessdb.cli:main"
+
+[tool.setuptools]
+packages = ["chessdb"]

@@ -1,0 +1,3 @@
+chess-as-a-database format v1 test vector
+chess-as-a-database format v1 test vector
+chess-as-a-database format v1 test vector
